@@ -1,5 +1,3 @@
-# Motor & ESC
-
 ![motor-esc](https://github.com/user-attachments/assets/9f6a1d9c-457f-4d56-b82b-ad66fd0b6a01)
 
 ## Motor

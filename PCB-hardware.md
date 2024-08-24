@@ -8,6 +8,8 @@
 
 ## BMP280
 
+[datasheet](https://cdn-shop.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf)
+
 ## ESP32
 
 ## RFM95
